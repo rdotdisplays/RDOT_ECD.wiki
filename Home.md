@@ -27,8 +27,7 @@ This guide helps you getting started with the Rdot display by using an Arduino U
 4. Click upload (the right arrow on the upper left in the Arduino IDE)
 5. That's it! Your display should now turn on and off!
 
-`
-#include <RDOT_ECD.h>
+`#include <RDOT_ECD.h>
 int segments[7] = {2,3,4,5,6,7,8};      //The work-pins connected to the display electrodes
 int com = 9;                            //The common-pin connected to the display common electrode 
 RDOT_ECD ECD(com, segments, sizeof(segments), 120, 2000); //Creating the ECD object
@@ -46,5 +45,4 @@ void loop() {
 
   ECD.set(states2);                     //Turn on all segments
   delay(10000);                         //Wait for ten seconds
-}
-`
+}`

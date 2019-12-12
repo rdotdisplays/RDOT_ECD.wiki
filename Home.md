@@ -1,4 +1,4 @@
-# Getting started with the Rdot Electrochromic Display
+# Getting started with the Rdot Electrochromic Displays
 This guide helps you getting started with the Rdot display with an Arduino Uno microcontroller. All required components can be ordered from [rdotdisplays.com](rdotdisplays.com). 
 
 ## Required hardware

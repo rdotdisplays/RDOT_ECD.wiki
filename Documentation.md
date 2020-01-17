@@ -17,10 +17,14 @@
 
 Removing all potential content on the display.
 
-### Updating the display
+### Updating the display state.
 `ECD.set(int state[]);`
 
-Updates the display from one state to another.
+Updates the display from one state.
+
+`ECD.setNumber(int digit);`
+
+Used to update the 7-segment display to a certain digit between 0 and 9. 
 
 ### Refresh the display
 `ECD.refresh();`

@@ -18,13 +18,17 @@
 Removing all potential content on the display.
 
 ### Updating the display state
-`ECD.set(int state[]);`
-
-Updates the display from one state.
-
 `ECD.setNumber(int digit);`
 
 Used to update the 7-segment display to a digit between 0 and 9. 
+
+`ECD.set(int state[]);`
+
+If the display you are using isn't a seven segment display you might want to update the display segement by segment. ECD.set(int state[]) updates the display to a new state where each bool in state[] corresponds to one segment; 1 for dark segment and 0 for bright segment. For example:
+```
+bool new_state[7] = {1,0,1,0,1,0,1};    //Every second segment is dark and the others are bright.
+ECD.set(new_state);
+```
 
 ### Refresh the display
 `ECD.refresh();`

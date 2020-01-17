@@ -24,7 +24,7 @@ Updates the display from one state.
 
 `ECD.setNumber(int digit);`
 
-Used to update the 7-segment display to a certain digit between 0 and 9. 
+Used to update the 7-segment display to a digit between 0 and 9. 
 
 ### Refresh the display
 `ECD.refresh();`

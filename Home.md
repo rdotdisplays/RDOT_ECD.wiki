@@ -35,18 +35,13 @@ void setup() {
   ECD.init();                           //Initalizing the display (removing content)
 }
 
-void loop() {
-  bool states1[7] = {1,1,1,1,1,1,1};    //All segments on
-  bool states2[7] = {0,0,0,0,0,0,0};    //All segments off
- 
-  ECD.set(states1);                     //Turn on all segments
-  delay(10000);                         //Wait for ten seconds
-
-  ECD.set(states2);                     //Turn on all segments
-  delay(10000);                         //Wait for ten seconds
+void loop() {                           
+  for(int i=0; i<10; i++){              //Counting from 0-9
+      ECD.setNumber(i);                 //Update display to the number
+      delay(1000);                      //Wait for a second
+  }
 }
 ```
-
 4. Click upload (the right arrow on the upper left in the Arduino IDE)
-5. That's it! Your display should now turn on and off!
+5. That's it! Your display should now count from 0-9.
 

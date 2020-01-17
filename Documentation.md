@@ -17,7 +17,7 @@
 
 Removing all potential content on the display.
 
-### Updating the display state.
+### Updating the display state
 `ECD.set(int state[]);`
 
 Updates the display from one state.

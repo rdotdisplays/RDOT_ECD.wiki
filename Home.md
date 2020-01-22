@@ -37,7 +37,7 @@ void setup() {
 
 void loop() {                           
   for(int i=0; i<10; i++){              //Counting from 0-9
-      ECD.setNumber(i);                 //Update display to the number
+      ECD.setNumber(i);                 //Update display to number i
       delay(1000);                      //Wait for a second
   }
 }
